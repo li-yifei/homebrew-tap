@@ -12,4 +12,4 @@ Menu bar app and CLI for controlling an LG webOS TV.
 brew install --cask li-yifei/tap/lgtv-control
 ```
 
-Repo: https://github.com/li-yifei/lg-tv-control-menubar
+Repo: https://github.com/li-yifei/lgtv-control-menubar
